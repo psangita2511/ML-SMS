@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#BBDEFB</color>
+
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <color name="inbox_color">#2196F3</color>
+    <color name="sent_color">#4CAF50</color>
+    <color name="draft_color">#FF9800</color>
+
+    <!-- Category colors -->
+    <color name="cat_otp_text">#7B1FA2</color>
+    <color name="cat_otp_bg">#F3E5F5</color>
+    <color name="cat_promo_text">#E65100</color>
+    <color name="cat_promo_bg">#FFF3E0</color>
+    <color name="cat_gov_text">#1565C0</color>
+    <color name="cat_gov_bg">#E3F2FD</color>
+    <color name="cat_finance_text">#2E7D32</color>
+    <color name="cat_finance_bg">#E8F5E9</color>
+    <color name="cat_personal_text">#424242</color>
+    <color name="cat_personal_bg">#F5F5F5</color>
+
+    <color name="unread_bg">#E3F2FD</color>
+    <color name="chip_selected">#2196F3</color>
+    <color name="chip_unselected">#E0E0E0</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="error">#F44336</color>
+    <color name="success">#4CAF50</color>
+</resources>

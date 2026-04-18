@@ -1,0 +1,41 @@
+com.example.getallsms.app-pngs-0 E:\AI Project_interview\GetAllSmsApp_ML\app\build\generated\res\pngs\debug
+com.example.getallsms.app-resValues-1 E:\AI Project_interview\GetAllSmsApp_ML\app\build\generated\res\resValues\debug
+com.example.getallsms.app-packageDebugResources-2 E:\AI Project_interview\GetAllSmsApp_ML\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.getallsms.app-packageDebugResources-3 E:\AI Project_interview\GetAllSmsApp_ML\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.getallsms.app-debug-4 E:\AI Project_interview\GetAllSmsApp_ML\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.getallsms.app-debug-5 E:\AI Project_interview\GetAllSmsApp_ML\app\src\debug\res
+com.example.getallsms.app-main-6 E:\AI Project_interview\GetAllSmsApp_ML\app\src\main\res
+com.example.getallsms.app-recyclerview-1.3.2-7 F:\AndroidDev\.gradle\caches\transforms-4\0016996eb4796b30194a07d669f55094\transformed\recyclerview-1.3.2\res
+com.example.getallsms.app-emoji2-1.3.0-8 F:\AndroidDev\.gradle\caches\transforms-4\0a051d3e843b3bf694e2bb40ab257d80\transformed\emoji2-1.3.0\res
+com.example.getallsms.app-appcompat-1.7.0-9 F:\AndroidDev\.gradle\caches\transforms-4\1b761addfa267358f2fef1863f48658b\transformed\appcompat-1.7.0\res
+com.example.getallsms.app-lifecycle-livedata-ktx-2.8.7-10 F:\AndroidDev\.gradle\caches\transforms-4\1dea41294edffe3f6c4a7816621131d4\transformed\lifecycle-livedata-ktx-2.8.7\res
+com.example.getallsms.app-lifecycle-livedata-core-2.8.7-11 F:\AndroidDev\.gradle\caches\transforms-4\22d3a75f6ba2da472e33e6da68bba690\transformed\lifecycle-livedata-core-2.8.7\res
+com.example.getallsms.app-savedstate-1.2.1-12 F:\AndroidDev\.gradle\caches\transforms-4\3ffa78d05cdba171da277c10503bb4a7\transformed\savedstate-1.2.1\res
+com.example.getallsms.app-profileinstaller-1.3.1-13 F:\AndroidDev\.gradle\caches\transforms-4\419c5b4b97d013ea755a6c71d5cf81b0\transformed\profileinstaller-1.3.1\res
+com.example.getallsms.app-appcompat-resources-1.7.0-14 F:\AndroidDev\.gradle\caches\transforms-4\4d31a8428feec98e069123fd1f086094\transformed\appcompat-resources-1.7.0\res
+com.example.getallsms.app-startup-runtime-1.1.1-15 F:\AndroidDev\.gradle\caches\transforms-4\4d57e8f1a4e4eb011b236b4e6e6bbd0e\transformed\startup-runtime-1.1.1\res
+com.example.getallsms.app-core-runtime-2.2.0-16 F:\AndroidDev\.gradle\caches\transforms-4\551cc501f924191bf624cc8a814ee853\transformed\core-runtime-2.2.0\res
+com.example.getallsms.app-cardview-1.0.0-17 F:\AndroidDev\.gradle\caches\transforms-4\5f4f3bcce7b0adc554bfb56d4231ce1f\transformed\cardview-1.0.0\res
+com.example.getallsms.app-transition-1.5.0-18 F:\AndroidDev\.gradle\caches\transforms-4\65cb3c3ac379d79665fb9a7a75f50dab\transformed\transition-1.5.0\res
+com.example.getallsms.app-material-1.12.0-19 F:\AndroidDev\.gradle\caches\transforms-4\67fb45b93db53bd7eaae91453e996528\transformed\material-1.12.0\res
+com.example.getallsms.app-activity-ktx-1.9.3-20 F:\AndroidDev\.gradle\caches\transforms-4\7c2ebd450d0988921f8861362cfe5897\transformed\activity-ktx-1.9.3\res
+com.example.getallsms.app-fragment-1.5.4-21 F:\AndroidDev\.gradle\caches\transforms-4\7d23b629748662135e2c8e416f61a747\transformed\fragment-1.5.4\res
+com.example.getallsms.app-viewpager2-1.1.0-beta02-22 F:\AndroidDev\.gradle\caches\transforms-4\86d06f421b0a83fbd6861d361bd78188\transformed\viewpager2-1.1.0-beta02\res
+com.example.getallsms.app-lifecycle-viewmodel-ktx-2.8.7-23 F:\AndroidDev\.gradle\caches\transforms-4\a5727e07169ae258558121b8c5eaf2cd\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.example.getallsms.app-core-1.13.1-24 F:\AndroidDev\.gradle\caches\transforms-4\affbf59a5daff0deb25cf72499ca3267\transformed\core-1.13.1\res
+com.example.getallsms.app-drawerlayout-1.1.1-25 F:\AndroidDev\.gradle\caches\transforms-4\b0585f30d5105df8adb11bcbf7d59585\transformed\drawerlayout-1.1.1\res
+com.example.getallsms.app-lifecycle-livedata-2.8.7-26 F:\AndroidDev\.gradle\caches\transforms-4\b1578c2999d7fdda99e2a012b86d04ac\transformed\lifecycle-livedata-2.8.7\res
+com.example.getallsms.app-lifecycle-viewmodel-savedstate-2.8.7-27 F:\AndroidDev\.gradle\caches\transforms-4\b7d06bd51a5f94b2158e3069794ed5a6\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.example.getallsms.app-annotation-experimental-1.4.0-28 F:\AndroidDev\.gradle\caches\transforms-4\bd088df785e305a73769ec3812ca072e\transformed\annotation-experimental-1.4.0\res
+com.example.getallsms.app-lifecycle-process-2.8.7-29 F:\AndroidDev\.gradle\caches\transforms-4\be1a30b0bedc4596ae3685c7ba459bb9\transformed\lifecycle-process-2.8.7\res
+com.example.getallsms.app-constraintlayout-2.1.4-30 F:\AndroidDev\.gradle\caches\transforms-4\d0ee24db10f8851b8df1dddce34b6271\transformed\constraintlayout-2.1.4\res
+com.example.getallsms.app-customview-poolingcontainer-1.0.0-31 F:\AndroidDev\.gradle\caches\transforms-4\d101d7a46e29ad11330299e54baac7bc\transformed\customview-poolingcontainer-1.0.0\res
+com.example.getallsms.app-coordinatorlayout-1.1.0-32 F:\AndroidDev\.gradle\caches\transforms-4\d69a5f9825749a693c5299bfee06d13a\transformed\coordinatorlayout-1.1.0\res
+com.example.getallsms.app-lifecycle-viewmodel-release-33 F:\AndroidDev\.gradle\caches\transforms-4\d6febc160b718ad003b2f1c09a2aa0a4\transformed\lifecycle-viewmodel-release\res
+com.example.getallsms.app-lifecycle-livedata-core-ktx-2.8.7-34 F:\AndroidDev\.gradle\caches\transforms-4\da8ff960f2833dcb0b41bcaf4ae6a6b7\transformed\lifecycle-livedata-core-ktx-2.8.7\res
+com.example.getallsms.app-emoji2-views-helper-1.3.0-35 F:\AndroidDev\.gradle\caches\transforms-4\e46bab7731596d1c0172f2a67e206dc4\transformed\emoji2-views-helper-1.3.0\res
+com.example.getallsms.app-core-ktx-1.13.1-36 F:\AndroidDev\.gradle\caches\transforms-4\e78e406d7500b508527b4b69781f4e05\transformed\core-ktx-1.13.1\res
+com.example.getallsms.app-lifecycle-runtime-release-37 F:\AndroidDev\.gradle\caches\transforms-4\e9184db6253e4c0a1c2a239444ddfdb3\transformed\lifecycle-runtime-release\res
+com.example.getallsms.app-lifecycle-runtime-ktx-release-38 F:\AndroidDev\.gradle\caches\transforms-4\f1e2d400e3b39a9123440d5b8a7dcb04\transformed\lifecycle-runtime-ktx-release\res
+com.example.getallsms.app-savedstate-ktx-1.2.1-39 F:\AndroidDev\.gradle\caches\transforms-4\fc3e69c2053e75b1240b9be5c14fe990\transformed\savedstate-ktx-1.2.1\res
+com.example.getallsms.app-activity-1.9.3-40 F:\AndroidDev\.gradle\caches\transforms-4\fde801f9ab60dd9991403442a539ea55\transformed\activity-1.9.3\res

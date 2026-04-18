@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Reader</string>
+    <string name="title_sms_reader">SMS Reader</string>
+    <string name="search_hint">Search messages or sender…</string>
+    <string name="total_sms">Total: %d messages</string>
+    <string name="no_sms_found">No messages found</string>
+    <string name="loading_sms">Loading &amp; classifying…</string>
+
+    <!-- Type filter chips -->
+    <string name="filter_all">All</string>
+    <string name="filter_inbox">Inbox</string>
+    <string name="filter_sent">Sent</string>
+    <string name="filter_draft">Draft</string>
+
+    <!-- Category filter chips -->
+    <string name="cat_all">All Categories</string>
+    <string name="cat_otp">🔐 OTP</string>
+    <string name="cat_promo">🎁 Promo</string>
+    <string name="cat_gov">🏛️ Govt</string>
+    <string name="cat_finance">💳 Finance</string>
+    <string name="cat_personal">💬 Personal</string>
+
+    <!-- Category section labels -->
+    <string name="cat_label_otp">OTP</string>
+    <string name="cat_label_promo">Promo</string>
+    <string name="cat_label_gov">Govt</string>
+    <string name="cat_label_finance">Finance</string>
+    <string name="cat_label_personal">Personal</string>
+
+    <!-- Detail screen -->
+    <string name="detail_title">Message Detail</string>
+    <string name="detail_from">From</string>
+    <string name="detail_date">Date &amp; Time</string>
+    <string name="detail_type">Type</string>
+    <string name="detail_category">Category</string>
+    <string name="detail_message">Message</string>
+    <string name="btn_copy">Copy Message</string>
+    <string name="msg_copied">Message copied!</string>
+
+    <!-- Permission -->
+    <string name="perm_sms_title">SMS Permission Required</string>
+    <string name="perm_sms_message">This app needs READ_SMS permission to display your messages.</string>
+    <string name="perm_grant">Grant Permission</string>
+    <string name="perm_denied_msg">Permission denied. Cannot read SMS.</string>
+    <string name="open_settings">Open Settings</string>
+
+    <!-- Badge format: "45" shown in chip -->
+    <string name="badge_count">%d</string>
+</resources>
